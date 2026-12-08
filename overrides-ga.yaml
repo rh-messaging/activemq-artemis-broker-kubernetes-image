@@ -2,7 +2,7 @@
 name: &name "amq-broker-7/amq-broker-714-openshift-rhel9"
 description: "Red Hat AMQ Broker 7.14.2 OpenShift container image"
 version: &version "7.14.2"
-from: "registry-proxy.engineering.redhat.com/rh-osbs/amq-broker-7-amq-broker-714-rhel9@sha256:d850897d23017ba34cc84c59011de30e1a0c6aaec5a6823f97e245410ecba2fa"
+from: "registry-proxy.engineering.redhat.com/rh-osbs/amq-broker-7-amq-broker-714-rhel9@sha256:c78bbfe39a3e5268dfa5441caa29bdc886588e3290c3b68b01c9bf914799301f"
 labels:
   - name: "io.k8s.display-name"
     value: "Red Hat AMQ Broker 7.14.2"
